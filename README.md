@@ -21,7 +21,7 @@ The Hospital Management System is a Java console-based application developed usi
 * Java
 * JDBC
 * MySQL
-* Eclipse IDE
+* Spring Tool Suite (STS)
 * Object-Oriented Programming (OOP)
 
 ## Project Structure
